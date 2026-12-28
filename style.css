@@ -1572,5 +1572,11 @@ font-size: 25px;
 .aboutusmain1box{
     background-color: #f8a5b5;
     width: 200px;
-
+}
+.aboutussubmain1{
+    display: flex;
+    gap: 30px;
+}
+.aboutussubmaintext{
+    text-align: center;
 }
