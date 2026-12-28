@@ -1,0 +1,219 @@
+<!Doctype Html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    <body>
+        
+<div class="nav">
+ <h6>FREE PAN-INDIA Delivery ON ORDERS ABOVE Rs.2,999</h6>
+ <h6>Festive Special Offers: Flat 20% Off Code: UTSAV2025</h6>
+ <h6>CUSTOMER CARE:+91 8056557188</h6>
+ <h6>SUPPORT@vijaykumarvnr27@gmail.com</h6>
+</div>
+<div class="header">
+<div class="navimg">
+    <img src="./image/flower.png" width="80px" height="60px">
+    <div class="navtext">
+   <h2>VIJAY FASHION CLOTHINGS</h2>
+    <b><P>ART OF INDIAN TEXTILES</P></b>
+</div>
+
+<div class="navsearch">
+    <input type="text" placeholder="Search Sarees, Lehengas, Sherwanis">
+     <button><i class="fa-solid fa-magnifying-glass"></i></button>
+</div>
+<div class="navright">
+<a href="whishlist.html"> <i class="fa-regular fa-heart"></i></a>
+<a href="User.html"><i class="fa-solid fa-user"></i></a>
+</div>
+</div>  
+<div class="nav2">
+    <a href="index.html">HOME</a>
+    <a href="Aboutus.html">ABOUT US</a>
+    <a href="Products.html">PRODUCTS</a>
+    <a href="men.html">MEN</a>
+    <a href="Women.html">WOMEN</a>
+    <a href="Kids.html">KIDS</a>
+    <a href="Contact.html">CONTACT US</a>
+</div>
+<div class="sareemain1">
+    <div class="sareetext1">
+    <h2>Women’s Sarees & Bridal<br> Couture</h2>
+    <p>Handwoven Kanjivarams, heirloom Banarasi brocades, and contemporary <br>organza drapes crafted by master artisans across India.</p>
+    <div class="footermain">
+        <div class="sareemainfooter">
+        <h3>48</h3>
+        <p>Curated Pieces</p>
+        </div>
+
+<div class="sareemainfooter">
+<h3>100%</h3>
+    <p>Silk Mark Certified</p>
+</div>
+<div class="sareemainfooter">
+    <h3>Free</h3>
+    <p>Bespoke Blouse Tailoring</p>
+</div>
+</div>
+</div>
+<div class="sareeimg1">
+    <img src="./image/sareemain.jpeg" height="400px">
+    </div>
+</div>
+</div>
+<div class="sareemain2">
+    <div class="sareemain2left">
+    <h2><center>Filters</center></h2> 
+    <H4>Category</H4> 
+    <input type="checkbox" id="saree" name="saree" value="saree">Kanchipuram Sarees<br>
+    <input type="checkbox" id="saree" name="saree" value="saree">Banarasi Sarees<br>
+    <input type="checkbox" id="saree" name="saree" value="saree">Organza Sarees<br>
+    <h4>Price Range</h4>
+    <input type="range" id="price" name="price" min="0" max="10000" value="5000" ><br>
+    <button class="sareebtn1" onclick="filterProducts()">Rs.500</button>
+     <button class="sareebtn1" onclick="filterProducts()">Rs.1000</button><br>
+     <button class="sareebtn1" onclick="filterProducts()">Rs.2000</button>
+     <button class="sareebtn1" onclick="filterProducts()">Rs.5000</button><br>   
+        <h4>Size</h4>
+        <button class="sareebtn1" onclick="filterProducts()">S</button>
+        <button class="sareebtn1" onclick="filterProducts()">M</button>
+        <button class="sareebtn1" onclick="filterProducts()">L</button>
+        <button class="sareebtn1" onclick="filterProducts()">XL</button>
+<h4>Color</h4>
+<button class="sareebtn1color1" onclick="filterProducts()"></button>
+<button class="sareebtn1color2" onclick="filterProducts()"></button>
+<button class="sareebtn1color3" onclick="filterProducts()"></button>
+<button class="sareebtn1color4" onclick="filterProducts()"></button> 
+<button class="sareebtn1color5" onclick="filterProducts()"></button>
+<button class="sareebtn1color6" onclick="filterProducts()"></button>
+    </div>
+<div class="sareemain2right">
+    <div class="sareemain2right1sort">
+<label for="sort">Sort by:</label>
+        <select id="sort" name="sort" onchange="sortProducts()">
+            <option value="popularity">Popularity</option>
+            <option value="price_low_high">Price: Low to High</option>
+            <option value="price_high_low">Price: High to Low</option>
+        </select>
+        </div>
+
+<div class="sareemain2right1">
+        <div class="sareemain2right1img">
+            <img src="./image/saree1.jpeg" height="300px" width="250px">
+        <div class="sareemain2right1h1">
+            <h3>Banarasi Saree</h3>
+            <div class="sareemain2right1p1">
+            <p>Rs. 10,000</p>
+             <button>Add Cart</button>
+        </div> 
+        </div>
+        </div>
+        <div class="sareemain2right1img">
+            <img src="./image/saree2.jpg" height="300px" width="250px">
+        <div class="sareemain2right1h1">
+            <h3>Kanchipuram Sarees</h3>
+            <div class="sareemain2right1p1">
+            <p>Rs. 22,250</p>
+        <button>Add Cart</button>    
+        </div>
+        </div>
+        </div>
+        <div class="sareemain2right1img">
+            <img src="./image/saree3.jpeg" height="300px" width="250px">
+        <div class="sareemain2right1h1">
+            <h3>Organza Sarees</h3>
+            <div class="sareemain2right1p1">
+            <p>Rs. 5,000</p>
+             <button>Add Cart</button>
+        </div>
+        </div>
+        </div>
+          <div class="sareemain2right1img">
+            <img src="./image/saree4.jpg" height="300px" width="250px">
+        <div class="sareemain2right1h1">
+            <h3>Wine Georgette Cocktail Saree</h3>
+            <div class="sareemain2right1p1">
+            <p>Rs.12,999</p>
+             <button>Add Cart</button>
+        </div>
+        </div>
+        </div>
+    </div>
+    
+
+<div class="sareemain2right2">
+        <div class="sareemain2right1img">
+            <img src="./image/saree5.jpg" height="300px" width="250px">
+        <div class="sareemain2right1h1">
+            <h3>Sand Tussar Kalamkari Saree</h3>
+            <div class="sareemain2right1p1">
+            <p>Rs. 16,200</p>
+             <button>Add Cart</button>
+        </div>
+        </div>
+        </div>       
+        <div class="sareemain2right1img">
+            <img src="./image/saree6.jpg" height="300px" width="250px">
+        <div class="sareemain2right1h1">
+            <h3>Champagne Tissue Silk Saree</h3>
+            <div class="sareemain2right1p1">
+            <p>Rs. 35,000</p>
+             <button>Add Cart</button>
+        </div>
+        </div>
+        </div>
+        <div class="sareemain2right1img">
+            <img src="./image/saree7.jpg" height="300px"width="250px" >
+        <div class="sareemain2right1h1">
+            <h3>Ivory Banarasi Kadwa Saree</h3>
+           <div class="sareemain2right1p1">
+            <p>Rs. 16,200</p>
+             <button>Add Cart</button>
+        </div>
+        </div>
+    </div>
+    <div class="sareemain2right1img">
+            <img src="./image/saree8.jpg" height="300px" width="250px">
+        <div class="sareemain2right1h1">
+            <h3>Blush Rose Organza Drape</h3>
+           <div class="sareemain2right1p1">
+            <p>Rs. 5,000</p>
+             <button>Add Cart</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+</div>
+</div>
+<div class="menmain8">
+    <div class="container8-contact1">
+    <h2>VIJAY FASHION CLOTHINGS</h2>
+    <p>Curating timeless Indian handlooms, artisanal weaves, and <br>ceremonial couture crafted by master weavers across India.</p>
+    <h4>© 2025 Vijay Fashion Clothings. All rights reserved.</h4>
+</div>
+<div class="container8-contact2">
+    <H3>QUICK LINKS</H3>
+    <a href="index.html">Home</a><br>
+    <a href="men.html">Men Collection</a><br>
+    <a href="Women.html">Women Collection</a><br>
+    <a href="Kids.html"> Kids Collection</a><br>
+</div>
+<div class="container8-contact3">
+    <h3>Contact Us</h3>
+    <p>1 North Street,Virudhunagar, TamilNadu, 626001.</p>
+    <p>vijaykumarvnr27@gmail.com</p>
+    <p>+91 1234567890</p>
+   <a href="https://www.instagram.com/itz_vijay._.27?knvt=MWx1emxjdXJzN2Vrag=="><i class="fa-brands fa-square-instagram"></i></a>
+   <a href="https://mail.google.com/mail/u/0/#inbox/QgrcJHsTkKMXBmNhTMnfZBzPxcjTpVmGHNb?compose=GTvVlcSDZdGKqTsrBmVJGSZGJCpkCpHFMMjmWHQsDGcsnQtbbsCxrBctjqQLmbfPkhBjqlVjwlfDt"><i class="fa-regular fa-envelope-open"></i></a>
+   <a href="https://wa.me/919876543210"><i class="fa-solid fa-square-phone"></i></a>
+</div>
+
+</div>
+    </body>
+</html>
+ 
